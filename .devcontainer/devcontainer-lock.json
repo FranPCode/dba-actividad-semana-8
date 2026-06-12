@@ -1,0 +1,9 @@
+{
+  "features": {
+    "ghcr.io/devcontainers-extra/features/mongosh-homebrew:1": {
+      "version": "1.0.21",
+      "resolved": "ghcr.io/devcontainers-extra/features/mongosh-homebrew@sha256:d2d5b11c86235ef26b42eda1ed50017fdff07976b8b517bc0981c65692a6869f",
+      "integrity": "sha256:d2d5b11c86235ef26b42eda1ed50017fdff07976b8b517bc0981c65692a6869f"
+    }
+  }
+}

@@ -1,0 +1,29 @@
+{
+    "name": "DBA-MEAN",
+    "dockerComposeFile": "docker-compose.yml",
+    "service": "app",
+    "workspaceFolder": "/workspaces/${localWorkspaceFolderBasename}",
+    "customizations": {
+        "vscode": {
+            "extensions": [
+                "christian-kohler.path-intellisense",
+                "christian-kohler.npm-intellisense",
+                "SonarSource.sonarlint-vscode",
+                "Angular.ng-template",
+                "dbaeumer.vscode-eslint",
+                "esbenp.prettier-vscode",
+                "rangav.vscode-thunder-client"
+            ]
+        }
+    },
+    "features": {
+        "ghcr.io/devcontainers-extra/features/mongosh-homebrew:1": {}
+    },
+    "forwardPorts": [
+        3000,
+        4200,
+        27017
+    ]
+    // "postCreateCommand": "yarn install",
+    // "remoteUser": "root"
+}

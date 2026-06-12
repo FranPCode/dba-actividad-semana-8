@@ -1,0 +1,69 @@
+Desarrollo del caso
+
+Introducción
+
+Una nueva startup, FastShip, busca optimizar el proceso de envío de paquetes en la ciudad. 
+Actualmente, la empresa tiene dificultades para gestionar los pedidos, ya que no cuentan con un sistema centralizado para rastrear los envíos en tiempo real. 
+Han decidido desarrollar una aplicación basada en MEAN para solucionar este problema.
+
+Exposición del caso
+
+El equipo de FastShip ha diseñado un backend en Express con MongoDB, pero necesitan que los desarrolladores implementen las siguientes funcionalidades clave:
+
+    Registrar un nuevo envío en la base de datos con información como:
+        ID del pedido, 
+        remitente, 
+        destinatario, 
+        dirección de entrega 
+        estado del envío.
+
+    Actualizar el estado del envío (pendiente, en tránsito, entregado).
+    
+    Consultar envíos activos 
+    
+    buscar envíos por ID.
+
+Para ello, el equipo técnico ha decidido estructurar el backend utilizando:
+
+    Express para la gestión de rutas y controladores.
+    Mongoose para la conexión y manipulación de datos en MongoDB.
+
+Un modelo de datos para los envíos.
+
+3. Indicaciones específicas para resolver la actividad
+
+A partir del caso de la startup FastShip, desarrolla un backend funcional utilizando Express y MongoDB para gestionar los envíos. 
+La solución debe incorporar rutas, controladores y modelo de datos, siguiendo buenas prácticas de desarrollo web.
+
+Paso 1: Identificación del problema
+
+Deberás realizar lo siguiente:
+
+    Diseñar las rutas necesarias en Express para realizar las operaciones CRUD en la base de datos.
+    Implementar los controladores con lógica para manejar las peticiones.
+    Definir un modelo en Mongoose que represente los envíos en la base de datos.
+
+Configurar la conexión a MongoDB y probar la API con Postman o una herramienta similar.
+
+Paso 2: Solución
+
+Deberás programar las siguientes partes del backend:
+
+    Rutas: Implementación de las rutas en Express (envios.js).
+    Controladores: Métodos para manejar la lógica de negocio.
+    Modelo: Definir el esquema de datos en Mongoose.
+    Conexión a la base de datos: Configuración en MongoDB Atlas o Local.
+
+Paso 3: Argumentación
+
+Deberás justificar lo siguiente:
+
+    La elección de las estructuras de datos en MongoDB.
+    El uso de rutas y controladores en Express.
+    La forma en que manejan errores y validaciones.
+
+Paso 4: Conclusiones
+
+    Deberás escribir al menos dos conclusiones sobre:
+    Los desafíos enfrentados al implementar la API en Express con MongoDB.
+    Buenas prácticas para desarrollar un backend escalable y seguro.
