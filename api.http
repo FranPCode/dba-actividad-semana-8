@@ -1,0 +1,37 @@
+GET http://localhost:3000/envio
+
+###
+GET http://localhost:3000/envio/6a31fe864f8e193742a4e1bf
+
+###
+GET http://localhost:3000/envio/activos
+
+###
+POST http://localhost:3000/envio/
+Content-Type: application/json
+
+{
+    "remitente": "test",
+    "destinatario": "testeando",
+    "direccion": "avenida testeada 1234",
+    "estado": "pendiente"
+}
+
+###
+POST http://localhost:3000/envio/
+Content-Type: application/json
+
+{
+    "remitente": "daniel",
+    "destinatario": "luis",
+    "direccion": "av. campo verde b-400",
+    "estado": "entregado"
+}
+
+###
+PATCH http://localhost:3000/envio/6a31fe864f8e193742a4e1bf/estado
+Content-Type: application/json
+
+{
+    "estado": "pendiente"
+}

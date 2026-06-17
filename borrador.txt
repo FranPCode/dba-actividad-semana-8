@@ -1,0 +1,37 @@
+rutas:
+api/
+    envio/ 
+        {id}/ get: buscar envio
+        post: nuevo envio
+        {id}/estado/ patch
+        activos/ get: retornar todos los de estado activos
+    
+controladores:
+EnvioController
+    encontrar()
+        extraer id de url
+        buscar en db
+        retornar 200
+
+    guardar()
+        recibir data de body
+        validar
+        guardar en db
+        retornar 201
+    
+    estado()
+        extraer id desde ur
+        buscar en base de datos
+        extraer el campo estado
+        retornar json con el estado 200
+    
+    activos()
+        query en db, todos los registros con estado activo
+        retornar lista json con data 200
+
+modelos:
+    ID: number
+    remitente: string
+    destinatario: string
+    direccion: string
+    estado: string enum

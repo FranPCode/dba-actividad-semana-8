@@ -1,0 +1,25 @@
+{
+  "name": "dba-actividad-semana-8",
+  "version": "1.0.0",
+  "description": "Repositorio que contendra el trabajo de la semana 8 - API con express y mongodb",
+  "main": "index.js",
+  "scripts": {
+    "dev": "node --watch index.js 0.0.0.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/FranPCode/dba-actividad-semana-8.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "bugs": {
+    "url": "https://github.com/FranPCode/dba-actividad-semana-8/issues"
+  },
+  "homepage": "https://github.com/FranPCode/dba-actividad-semana-8#readme",
+  "dependencies": {
+    "express": "^5.2.1",
+    "mongoose": "^9.7.0"
+  }
+}
