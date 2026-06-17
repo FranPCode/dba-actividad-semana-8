@@ -39,13 +39,4 @@ export class EnvioController {
 
     return res.status(200).json(envio);
   }
-
-  async test(req, res) {
-    return res.status(200).json({ test: "testeando", db: await Envio.find() });
-  }
-
-  async delete(req, res) {
-    await Envio.deleteMany({});
-    return res.status(201).end();
-  }
 }
