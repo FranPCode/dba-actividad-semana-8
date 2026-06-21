@@ -9,7 +9,7 @@ Para desplegar y ejecutar esta aplicación en un entorno local, siga los siguien
 ### 1. Clonar el repositorio
 
 ```bash
-git clone <URL_DEL_REPOSITORIO>
+git clone https://github.com/FranPCode/dba-actividad-semana-8
 ```
 
 ### 2. Instalar las dependencias
