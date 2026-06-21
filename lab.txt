@@ -56,11 +56,51 @@ Paso 3: Argumentación
 Deberás justificar lo siguiente:
 
     La elección de las estructuras de datos en MongoDB.
+
+        mi estrucutra propuesta es:
+        {
+            remitente: String,
+            desinatario: String,
+            direccion: String,
+            estado: String
+        }
+
+        esto debido a que se necesita una gestion de envios en tiempo real.
+        Se escogio asi por el requisito de ser en tiempo real.
+        este enfoque permite una gran velocidad de envio de datos y diponibilidad completa
+        de los datos de cada envio
+
     El uso de rutas y controladores en Express.
+
+        decidi separar las rutas en un router, asi la epliacion podra escalar y el codigo se mantiene modular y enfocado.
+        este enfoque de rutas permite aplicar middlewares particulares a la ruta.
+        decidi usar un controlador unico para envios, asi se centralizan los metodos usados para cada ruta.
+
     La forma en que manejan errores y validaciones.
+
+        en la documentacion de express se encuentra que se puede usar un error handler global.
+        decidi usar este metodo que provee express para poder centralizar el manejo de errores. esto evita
+        duplicar codigo y evita tener la obligacion de manejar los errores en los controladores. asi, los controladores se mantienen enfocados
+        y solo necesitan lanzar un error que se vea por conveniente.
+
+        decidi crear un error personalizado (DocumentNotFound) para mantener esta linea en donde el controlador se enfoca en lanzar errores, mas no de manejarlos
+
+        deje que las validaciones sean manejadas por mongoose, mongoose permite crear validaciones en los schemas. cuando un documento no cumple con las validaciones,
+        mongoose lanza un error , este error es atrapado por el handler global y retorna una respuesta con un codigo adecuados.
+
 
 Paso 4: Conclusiones
 
     Deberás escribir al menos dos conclusiones sobre:
+    
     Los desafíos enfrentados al implementar la API en Express con MongoDB.
+
+        primera vez con mongoose
+        buscar validaciones con mongoose
+        el global error handler
+        conflictos con posicionamiento de rutas en el codigo
+        buscar maneras de modularizacion con rutas y controladores
+    
     Buenas prácticas para desarrollar un backend escalable y seguro.
+
+        aqui inventate lo que sea
